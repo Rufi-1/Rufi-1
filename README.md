@@ -18,4 +18,4 @@ Power BI · Advanced SQL · Django · Machine Learning · Generative AI (via Qsp
 - **[MediLingo](https://github.com/Rufi-1/medi-lingo)** — Healthcare language assistant (English/Hindi, text + audio)
 
 ### 📫 Reach me
-rufaiaman7790@gmail.com · [LinkedIn](https://linkedin.com/in/rufiaiman-6a7bba319)
+rufiaiman7790@gmail.com · [LinkedIn](https://linkedin.com/in/rufiaiman-6a7bba319/)
